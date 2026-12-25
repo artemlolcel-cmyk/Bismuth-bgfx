@@ -44,7 +44,7 @@ void logMessage(LogLevel level, const char* message) {
 } // namespace bismuth
 
 std::optional<std::string> readResourceFile(const fs::path& path) {
-        std::ifstream t(Mod::get()->getResourcesDir() / path.string());
+    std::ifstream t((Mod::get()->getResourcesDir() / path.string()).string());
     if (!t.is_open())
         return std::nullopt;
 
