@@ -20,12 +20,12 @@ class $modify(RendererPlayLayer, PlayLayer) {
         newPlayLayer = false;
     }
 
-    bool init(GJGameLevel *level, bool useReplay, bool dontCreateObjects) {
+    bool init(GJGameLevel *level, bool dontCreateObjects) {
         // if (!allGameObjects) {
         //     allGameObjects = CCArray::create();
         //     allGameObjects->retain();
         // }
-        return PlayLayer::init(level, useReplay, dontCreateObjects);
+        return PlayLayer::init(level, dontCreateObjects);
     }
 
     // This gets called from inside PlayLayer::setupHasCompleted()
